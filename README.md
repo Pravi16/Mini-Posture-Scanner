@@ -3,7 +3,7 @@
 A small scanner that reads a snapshot of cloud-account configuration (`data/inventory.json`), runs ten security checks
 against it, stores the findings and shows them in a dashboard. Python API + React/TypeScript dashboard, Docker, GitHub Actions.
 
-**Green CI run for the final commit:** `<paste link here after pushing>`
+**Green CI run for the final commit:** `https://github.com/Pravi16/Mini-Posture-Scanner/actions/runs/45759422915`
 
 ## Run it
 
