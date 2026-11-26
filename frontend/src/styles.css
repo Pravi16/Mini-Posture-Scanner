@@ -1,0 +1,22 @@
+body { font: 14px/1.4 system-ui, sans-serif; margin: 0; color: #1b1f24; background: #f6f8fa; }
+main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 48px; }
+header { padding: 8px 0 16px; font-size: 18px; font-weight: 600; }
+header a { color: inherit; text-decoration: none; }
+header small { font-weight: 400; color: #57606a; margin-left: 8px; }
+h1 { margin: 0; font-size: 22px; } h2 { font-size: 16px; margin: 24px 0 8px; }
+.row { display: flex; align-items: center; gap: 16px; margin: 12px 0; }
+.filters label { display: flex; flex-direction: column; font-size: 12px; color: #57606a; gap: 2px; }
+button, select { font: inherit; padding: 5px 10px; }
+button { cursor: pointer; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d0d7de; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #eaeef2; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #f6f8fa; font-size: 12px; white-space: nowrap; }
+.cards { display: flex; gap: 12px; }
+.card { background: #fff; border: 1px solid #d0d7de; border-radius: 6px; padding: 10px 16px; min-width: 110px; color: #57606a; }
+.big { font-size: 26px; font-weight: 600; color: #1b1f24; }
+.badge { white-space: nowrap; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 10px; background: #eaeef2; }
+.badge.FAIL, .badge.FAILED { background: #ffebe9; color: #a40e26; }
+.badge.PASS, .badge.COMPLETED { background: #dafbe1; color: #116329; }
+.badge.CANNOT_SCAN, .badge.RUNNING { background: #fff8c5; color: #7d4e00; }
+.error { color: #a40e26; background: #ffebe9; padding: 8px 12px; border-radius: 6px; }
+.nowrap { white-space: nowrap; overflow-wrap: normal; }

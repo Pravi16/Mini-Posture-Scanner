@@ -1,0 +1,23 @@
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      SCAN_WORKERS: "4"
+    volumes:
+      - gauntlet-data:/data # SQLite database survives restarts
+      - ./data:/inventory:ro # the snapshot to scan, read-only
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    ports:
+      - "3000:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  gauntlet-data:
